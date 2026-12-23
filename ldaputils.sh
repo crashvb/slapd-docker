@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source /usr/local/lib/entrypoint.sh
+source /usr/lib/entrypoint.sh
 
 export BOLD_RED='\033[0;1;31m'
 export YELLOW='\033[0;33m'

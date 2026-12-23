@@ -21,7 +21,7 @@
 # GNUTLS_DEBUG_LEVEL
 # gnutls-cli -l --priority="NORMAL"
 
-source /usr/local/lib/entrypoint.sh
+source /usr/lib/entrypoint.sh
 
 BOLD="\033[0;1m"
 
